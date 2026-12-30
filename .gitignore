@@ -1,0 +1,57 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Database and local data
+*.db
+*.sqlite
+*.sqlite3
+database/data/
+
+# Model weights and generated AI files
+*.pt
+*.pth
+*.onnx
+*.engine
+models/
+artifacts/
+embeddings/
+
+# Uploaded and generated files
+uploads/
+generated/
